@@ -7,13 +7,6 @@
 * **Program:** [UCSB Master of Environmental Data Science](https://bren.ucsb.edu/masters-programs/master-environmental-data-science).
 * **Term:** Fall 2026
 
-<<<<<<< HEAD
-![The Olympic cauldron is lit at the Los Angeles Memorial Coliseum ](heat-of-the-games/figures/olympics2.png)
-=======
-
-![The Olympic cauldron is lit at the Los Angeles Memorial Coliseum ](figures/olympics2.png)
->>>>>>> cc5d7df72e1c3ac054749b037a7470e2c1941c90
-
 
 ## About
 This project analyzes how land surface temperatures near LA28 Olympic venues differ from those in the broader Los Angeles urban area. Using Landsat imagery from August 21, 2026, we compare the mean temperature within 500 meters of 19 LA28 facilities to the mean for the Los Angeles–Long Beach–Anaheim urban area on the same date. Measurements include surfaces such as pavement, roofs, and vegetation.
