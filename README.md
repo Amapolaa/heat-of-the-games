@@ -6,6 +6,8 @@
 * **Course Title:** [EDS 220 - Working with Environmental Datasets](https://bren.ucsb.edu/courses/eds-220)
 * **Program:** [UCSB Master of Environmental Data Science](https://bren.ucsb.edu/masters-programs/master-environmental-data-science).
 * **Term:** Fall 2026
+![The Olympic cauldron is lit at the Los Angeles Memorial Coliseum ](heat-of-the-games/figures/olympics2.png)
+
 
 ## About
 This project analyzes how land surface temperatures near LA28 Olympic venues differ from those in the broader Los Angeles urban area. Using Landsat imagery from August 21, 2026, we compare the mean temperature within 500 meters of 19 LA28 facilities to the mean for the Los Angeles–Long Beach–Anaheim urban area on the same date. Measurements include surfaces such as pavement, roofs, and vegetation.
@@ -33,12 +35,14 @@ I will be creating a false color image of the Eaton and Palisades Fires using re
 * LA28 facilities. Download la28-facilities.csv from the EDS 220 shared data folder and save it in data/. The CSV contains coordinates for 19 venues.
 - LA28 facilities:`la28-facilities.csv`
 
+
 ##  Repository Structure
 ```bash
 
 heat-of-the-game
 ├──  README.md
 ├── figures
+|   └──
 ├──notebooks
 |  └── LA28.ipynb #Jypter notebook for the analysis
 ├── .gitignore                    
