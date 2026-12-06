@@ -6,6 +6,7 @@
 * **Course Title:** [EDS 220 - Working with Environmental Datasets](https://bren.ucsb.edu/courses/eds-220)
 * **Program:** [UCSB Master of Environmental Data Science](https://bren.ucsb.edu/masters-programs/master-environmental-data-science).
 * **Term:** Fall 2026
+
 ![The Olympic cauldron is lit at the Los Angeles Memorial Coliseum ](heat-of-the-games/figures/olympics2.png)
 
 
