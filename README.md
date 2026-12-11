@@ -54,8 +54,11 @@ heat-of-the-games
 ```
 
 ## References
-Galaz García, C. (2026). EDS 220: Working with Environmental Datasets. Master of Environmental Data Science, Bren School of Environmental Science & Management, University of California, Santa Barbara. https://meds-eds-220.github.io/MEDS-eds-220-course/
 
-Microsoft. (n.d.). Landsat Collection 2 Level-2. Microsoft Planetary Computer. https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2
+Galaz García, C. (2026). *EDS 220: Working with environmental datasets* [Course materials]. Bren School of Environmental Science & Management, University of California, Santa Barbara. https://meds-eds-220.github.io/MEDS-eds-220-course/
 
-U.S. Census Bureau. (2026). TIGER/Line shapefiles, 2026. U.S. Department of Commerce. https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.2026.html
+Getty Images. (2026). *LA28 Olympic venue* [Photograph]. The Athletic. https://static01.nyt.com/athletic/uploads/wp/2026/03/30204514/GettyImages-2255572988-scaled-e1774917948716.jpg
+
+Microsoft. (n.d.). *Landsat Collection 2 Level-2* [Data set]. Microsoft Planetary Computer. https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2
+
+U.S. Census Bureau. (2026). *TIGER/Line shapefiles, 2026* [Data set]. U.S. Department of Commerce. https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.2026.html
