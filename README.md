@@ -20,23 +20,18 @@ This analysis integrates Landsat surface temperature data, Los Angeles urban are
 * Converted Landsat surface temperature data to degrees Celsius.
 * Compared mean surface temperatures within 500 meters of each venue to the Los Angeles urban area average.
 
-## Instructions
-I will be creating a false color image of the Eaton and Palisades Fires using remote sensing data, highlighting the fire scar and exploring how coding and data visualization support enviormental monitoring.
-
 ## Data
 
 *The three datasets we will be working with:*
 
 * **Landsat Surface temperature collection 2 level-2 surface temperature landsat-c2-l2**
-- The notebook opens the `lwir11` asset from the *landsat-c2-l2 collection* through the Microsoft Planetary Computer STAC catalog. The selected scene is `LC08_L2SP_041036_20260821_02_T1`
+- The notebook opens the `lwir11` asset from the *landsat-c2-l2 collection* through the Microsoft Planetary Computer STAC catalog. The selected scene is:`LC08_L2SP_041036_20260821_02_T1`.
 
 * **Los Angeles urban area**
-- The notebook selects Los Angeles–Long Beach–Anaheim from the national dataset. Download the `2026 TIGER/Line` Urban Areas shapefile`tl_2026_us_uac20`Los Angeles urban area
+- The notebook selects Los Angeles–Long Beach–Anaheim from the U.S. Census `2026 TIGER/Line` shapefile`tl_2026_us_uac20. This will allow us to study areas and calculate the average urban surface temperature.
 
 * **LA28 Facilities**
-* LA28 facilities. Download la28-facilities.csv from the EDS 220 shared data folder and save it in data/. The CSV contains coordinates for 19 venues.
-- LA28 facilities:`la28-facilities.csv`
-
+* The LA28 facilities file, `la28-facilities.csv`, contains the 19 Olympic venues used to identify facility locations and create the 500-meter buffer for temperature comparisons.
 
 ##  Repository Structure
 ```bash
