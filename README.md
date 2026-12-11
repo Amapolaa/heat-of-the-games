@@ -8,6 +8,7 @@
 * **Term:** Fall 2026
 
 ![LA28 Olympic Games](figures/LA-Olympics.png)
+*Photo: Frederic J. Brown/Getty Images.*
 
 ## Introduction
 As Los Angeles prepares to host the 2028 Summer Olympics, extreme summer heat poses a significant risk to the health and safety of athletes, workers, and spectators. This report employs Landsat surface temperature data to compare average temperatures at LA28 facilities with those across the broader Los Angeles urban area. The primary objective is to identify which Olympic venues are located in relatively hotter areas and to evaluate potential heat exposure across the region.
@@ -54,6 +55,8 @@ heat-of-the-games
 ```
 
 ## References
+
+Brown, F. J. (2026). *[Description of the photo]* [Photograph]. Getty Images. The Athletic. https://static01.nyt.com/athletic/uploads/wp/2026/03/30204514/GettyImages-2255572988-scaled-e1774917948716.jpg
 
 Galaz García, C. (2026). *EDS 220: Working with environmental datasets* [Course materials]. Bren School of Environmental Science & Management, University of California, Santa Barbara. https://meds-eds-220.github.io/MEDS-eds-220-course/
 
