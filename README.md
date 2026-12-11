@@ -1,56 +1,60 @@
-# Heat of the Games
- Mapping Surface Temperatures at LA28 Venues
- 
+# Heat of the Games: Mapping Surface Temperatures at LA28 Venues
+---
+
 * **Author:** Amapola Garcia
-* **Date:** December 6,2026
+* **Date:** December 11, 2026
 * **Course Title:** [EDS 220 - Working with Environmental Datasets](https://bren.ucsb.edu/courses/eds-220)
-* **Program:** [UCSB Master of Environmental Data Science](https://bren.ucsb.edu/masters-programs/master-environmental-data-science).
+* **Program:** [UCSB Master of Environmental Data Science](https://bren.ucsb.edu/masters-programs/master-environmental-data-science)
 * **Term:** Fall 2026
 
+![LA28 Olympic Games](figures/LA-Olympics.png)
 
 ## Introduction
 As Los Angeles prepares to host the 2028 Summer Olympics, extreme summer heat poses a significant risk to the health and safety of athletes, workers, and spectators. This report employs Landsat surface temperature data to compare average temperatures at LA28 facilities with those across the broader Los Angeles urban area. The primary objective is to identify which Olympic venues are located in relatively hotter areas and to evaluate potential heat exposure across the region.
 
-# Purpose
-This analysis integrates Landsat surface temperature data, Los Angeles urban area boundaries, and LA28 facility locations to quantify relative heat exposure at Olympic venues. Average surface temperatures are calculated within a 500-meter buffer around each facility and compared to the urban area average. This method identifies venues in hotter or cooler areas and measures the degree of temperature difference.
+## Purpose
+This repository contains one notebook, `LA28.ipynb`. It integrates Landsat surface temperature data, Los Angeles urban area boundaries, and LA28 facility locations to quantify relative heat exposure at Olympic venues. Average surface temperatures are calculated within a 500-meter buffer around each facility and compared to the urban area average. This method identifies venues in hotter or cooler areas and measures the degree of temperature difference.
 
 ## Highlights of the Analysis
 * Searched the Landsat catalog for scenes with minimal cloud cover over Los Angeles.
-* Confirmed each scene included all 19 LA28 venues.
+* Checked which Landsat scenes covered all 19 LA28 venues and chose a Landsat 9 scene from September 30, 2026.
 * Converted Landsat surface temperature data to degrees Celsius.
 * Compared mean surface temperatures within 500 meters of each venue to the Los Angeles urban area average.
+* Created a bar plot and a map showing each venue's difference from the urban average.
 
 ## Data
+*The three datasets used in this analysis:*
 
-*The three datasets we will be working with:*
-
-* **Landsat Surface temperature collection 2 level-2 surface temperature landsat-c2-l2**
-- The notebook opens the `lwir11` asset from the *landsat-c2-l2 collection* through the Microsoft Planetary Computer STAC catalog. The selected scene is:`LC08_L2SP_041036_20260821_02_T1`.
+* **Landsat Collection 2 Level-2 surface temperature (`landsat-c2-l2`)**
+    * The notebook opens the `lwir11` surface temperature band from the Microsoft Planetary Computer STAC catalog. The selected scene is `LC09_L2SP_041036_20260930_02_T1`, taken by Landsat 9 on September 30, 2026.
 
 * **Los Angeles urban area**
-- The notebook selects Los Angeles–Long Beach–Anaheim from the U.S. Census `2026 TIGER/Line` shapefile`tl_2026_us_uac20. This will allow us to study areas and calculate the average urban surface temperature.
+    * The notebook selects the Los Angeles–Long Beach–Anaheim urban area from the U.S. Census `2026 TIGER/Line` Urban Areas shapefile `tl_2026_us_uac20`.
 
-* **LA28 Facilities**
-* The LA28 facilities file, `la28-facilities.csv`, contains the 19 Olympic venues used to identify facility locations and create the 500-meter buffer for temperature comparisons.
+* **LA28 facilities**
+    * The LA28 facilities file, `la28-facilities.csv`, from the EDS 220 shared data folder, contains the 19 Olympic venues used to create the 500-meter buffers.
 
-##  Repository Structure
+The shapefile and CSV are not stored in this repository. To run the notebook, save them in a `data/` folder as shown below.
+
+## Repository Structure
 ```bash
-
-heat-of-the-game
-├──  README.md
+heat-of-the-games
+├── README.md
+├── .gitignore
+├── LICENSE
 ├── figures
-|   └──
-├──notebooks
-|  └── LA28.ipynb #Jypter notebook for the analysis
-├── .gitignore                    
-│    data/                        
-│     ├── tl_2026_us_uac20 
-│     └── la28-facilities.csv         
-└── LICENSE
+│   ├── LA-Olympics.png
+│   ├── olympics.jpg
+│   └── olympics2.png
+├── notebooks
+│   └── LA28.ipynb          # Jupyter notebook with the analysis
+└── data                    # Not tracked by git
+    ├── tl_2026_us_uac20
+    └── la28-facilities.csv
 ```
 
 ## References
-Galaz García, C. (2025). EDS 220: Working with Environmental Datasets. Master of Environmental Data Science, Bren School of Environmental Science & Management, University of California, Santa Barbara. https://meds-eds-220.github.io/MEDS-eds-220-course/
+Galaz García, C. (2026). EDS 220: Working with Environmental Datasets. Master of Environmental Data Science, Bren School of Environmental Science & Management, University of California, Santa Barbara. https://meds-eds-220.github.io/MEDS-eds-220-course/
 
 Microsoft. (n.d.). Landsat Collection 2 Level-2. Microsoft Planetary Computer. https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2
 
